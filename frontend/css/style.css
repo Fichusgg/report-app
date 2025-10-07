@@ -1,0 +1,9 @@
+body {
+  background: #f8f9fa;
+}
+.screen {
+  display: none;
+}
+.screen.active {
+  display: block;
+}
